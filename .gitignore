@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# Data 
+*.zip
+data/
+healthcare_intents_120k_bundle.zip
+
+# Training outputs / artifacts
+artifacts/
+distilbert-intent/
+bert-intent/
+runs/
+logs/
+
+# OS junk
+.DS_Store
+Thumbs.db

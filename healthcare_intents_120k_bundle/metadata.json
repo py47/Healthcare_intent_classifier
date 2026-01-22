@@ -1,0 +1,39 @@
+{
+  "created_utc": "2025-10-21T04:32:21Z",
+  "total_rows": 120000,
+  "intents": [
+    "BOOK_APPOINTMENT",
+    "CANCEL_APPOINTMENT",
+    "RESCHEDULE_APPOINTMENT",
+    "TEST_RESULTS",
+    "INSURANCE_QUERY",
+    "BILLING_PAYMENT",
+    "EMERGENCY",
+    "MEDICATION_REFILL",
+    "CLINIC_HOURS_LOCATION",
+    "GENERAL_HEALTH_INFO"
+  ],
+  "rows_per_intent": 12000,
+  "splits": {
+    "train": 84000,
+    "val": 18000,
+    "test": 18000
+  },
+  "noise_levels": {
+    "0": 54337,
+    "1": 41669,
+    "2": 23994
+  },
+  "license": "CC BY 4.0 (synthetic)",
+  "pii_policy": "No PHI; synthetic only; placeholders may be used by downstream users",
+  "columns": [
+    "id",
+    "text",
+    "intent",
+    "source",
+    "split",
+    "notes",
+    "noise_level"
+  ],
+  "generation_notes": "Templates with slot filling; noise functions include typos, casing, emojis, fillers, abbreviations, whitespace, and unicode confusables."
+}
